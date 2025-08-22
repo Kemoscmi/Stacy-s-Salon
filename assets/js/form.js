@@ -34,8 +34,8 @@ document.addEventListener("DOMContentLoaded", function () {
     btn.value = "Enviando...";
 
     // --- Envío con EmailJS ---
-    const serviceID = "default_service";
-    const templateID = "template_27m6vxx";
+    const serviceID = "service_645uecz";
+    const templateID = "template_01rq8mk";
 
     emailjs.sendForm(serviceID, templateID, form)
       .then(() => {
